@@ -1,0 +1,109 @@
+#contactPage{
+    min-height: calc(100vh-4rem);
+    width: 100vw;
+    max-width: 60rem;
+    margin: 0 auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.contactPageTitle{
+     font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 2.5rem;
+    padding-top: 3rem;
+}
+.clientDesc{
+     font-size: 0.9rem;
+    max-width: 51rem;
+    font-weight: 300;
+    
+}
+
+.clientsImgs{
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 1rem 0;
+}
+
+.clientImg{
+    width: 8rem;
+    height: auto;
+}
+
+.contactDesc{
+    font-size: medium;
+    
+    font-weight:300;
+    margin-bottom: 2rem;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    max-width: 40rem;
+}
+
+.contactForm{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+    max-width: 30rem;
+    margin-top: 1rem;
+}
+
+.name, .email,.number{
+    padding: 0.75rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 70vw;
+    max-width: 30rem;
+}
+
+.message{
+    padding: 0.75rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    resize: none;    
+    overflow: hidden;
+     width: 70vw;
+    max-width: 30rem;
+}
+
+.submitBtn{
+     background:linear-gradient(to right,white,yellow);
+    margin: 1rem 0;
+    padding: 0.75rem 1.5rem;
+    border-radius:2rem ;
+    border: none;
+}
+
+.submitBtn:hover{
+    background: linear-gradient(to right, yellow, white);
+    cursor: pointer;
+}
+
+
+.links{
+    margin-top: 2rem;
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.link{
+    color: #007BFF;
+    text-decoration: none;
+    font-weight: 500;
+    height: 3rem;
+    width: 3rem;
+    cursor: pointer;
+}

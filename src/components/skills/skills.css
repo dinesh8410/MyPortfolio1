@@ -1,0 +1,79 @@
+#skills{
+    overflow: hidden;
+    width: 100vw;
+    max-width: 65rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 0 auto;
+    
+}
+
+.skillsTitle{
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 2.5rem;
+    /* padding-top: 3rem; */
+}
+
+.skillsDesc{
+    font-size: 0.9rem;
+    max-width: 51rem;
+    font-weight: 300;
+    padding: 0 2rem;
+}
+
+.skillsBars{
+    margin: 1.5rem;
+    width: 100vw;
+    max-width: 80%;
+    text-align: left;
+}
+
+.skillBar{
+        display: flex;
+        margin: 1rem;
+        padding:1.5rem 2rem;
+        border-radius: .5rem;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        align-items: center;
+        background: rgb(50,50,50);
+    }
+    .skillBar img{
+        width: 3rem;
+        height: 3rem;
+        margin-right: 2rem;
+        object-fit: cover;
+    }
+    .skillsBarText>h2{
+        font-size: 1.2rem;
+        font-weight: 500;
+    }
+    .skillsBarText>p{
+        font-size: 0.9rem;
+        font-weight: 300;
+    }
+
+    @media  screen and (max-width:720px) {
+        .skillsBarText>p{
+            font-size: 2vw;
+        }
+        
+    }
+
+    @media  screen and (max-width:480px) {
+        .skillsBarText>p{
+            font-size: 2vw;
+        }
+
+        .skillBar img{
+            width: 2.5rem;
+            height: 2.5rem;
+        }
+        .skillsBarText>h2{
+            font-size: 1rem;
+        }
+        
+    }

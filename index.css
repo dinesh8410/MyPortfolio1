@@ -1,0 +1,16 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    background: transparent;
+    font-family: 'Poppins',sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #2e0249 0%, #5b0f7a 45%, #a32f7a 100%);
+
+    color: white;
+    overflow: hidden;
+    overflow: scroll;
+}
